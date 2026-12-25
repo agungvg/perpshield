@@ -28,6 +28,10 @@ drives a hard gate: divergence from the HyperCore oracle beyond 100 bps (or a
 stale CoinGecko timestamp) BLOCKS the trade. Change the input and the verdict
 changes — try the "CoinGecko price shock" slider in the demo.
 
+## Live
+- Demo: https://perpshield-lyso.vercel.app
+- Repo: https://github.com/agungvg/perpshield
+
 ## Quick start
 ```bash
 forge test -vv                 # 13 tests

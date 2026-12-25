@@ -25,10 +25,10 @@ HyperCore oracle; >100 bps or stale → BLOCK. Demo slider "CoinGecko price
 shock" shows verdict flipping live. [FILL: Analyst key claim + endpoint log]
 
 ## Links
-- Demo: [FILL Vercel URL]
-- Repo: [FILL GitHub URL] (build-window commits: [FILL])
-- Video (≤3 min): [FILL]
-- Deployment (testnet 99801): [FILL explorer link] · Example tx: [FILL]
+- Demo: https://perpshield-lyso.vercel.app
+- Repo: https://github.com/agungvg/perpshield (build-window commits: docs/perpshield-demo.mp4 in repo (upload at submit))
+- Video (≤3 min): docs/perpshield-demo.mp4 in repo (upload at submit)
+- Deployment (testnet 99801): [FILL explorer link] · Example tx: docs/perpshield-demo.mp4 in repo (upload at submit)
 
 ## Pre-existing vs build-window work
 Pre-existing (Dec 2026): guard/adapter contracts, tests, MCP/CLI, demo,
